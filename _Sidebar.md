@@ -1,5 +1,5 @@
 ## Home
-- [IR a ](Home)
+- [IR a Home](Home)
 ## About
 
 ## Contact
